@@ -1,0 +1,78 @@
+# ────────────────
+# Python
+# ────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.pkl
+*.log
+
+# Archivos de entorno
+.env
+.env.*
+.venv/
+venv/
+ENV/
+env/
+*.env
+
+# Archivos temporales / cache
+*.tmp
+*.bak
+*.swp
+.cache/
+.mypy_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ────────────────
+# IDEs y editores
+# ────────────────
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# ────────────────
+# Dependencias
+# ────────────────
+pip-wheel-metadata/
+dist/
+build/
+*.egg-info/
+.eggs/
+
+# ────────────────
+# Docker
+# ────────────────
+docker-compose.override.yml
+*.pid
+*.sock
+
+# ────────────────
+# FastAPI / Uvicorn
+# ────────────────
+*.db
+*.sqlite3
+*.sqlite
+logs/
+instance/
+uploads/
+media/
+staticfiles/
+
+# ────────────────
+# OS específicos
+# ────────────────
+.DS_Store
+Thumbs.db
+
+# ────────────────
+# Tests
+# ────────────────
+test_results/
+coverage.xml
+pytestdebug.log
