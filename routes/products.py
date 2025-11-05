@@ -1,8 +1,10 @@
-from fastapi import APIRouter
+from fastapi import APIRouter, Depends
+from middlewares.checkToken import checkToken
 
 router = APIRouter(
     prefix="/products",     # prefijo para todas las rutas
-    tags=["Products"]       # nombre del grupo en Swagger
+    tags=["Products"],      # nombre del grupo en Swagger
+    dependencies=[Depends(checkToken)]
 )
 
 products = [
